@@ -116,6 +116,13 @@ My development toolkit includes programming languages, frameworks, and tools use
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
 </p>
 
+### Game Engines
+
+<p>
+  <img src="https://img.shields.io/badge/Unity-000000?style=flat&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white" />
+</p>
+
 ### Game Development
 
 <p>
@@ -160,6 +167,7 @@ An independent game development project focused on creating a dungeon-based expe
 The project explores fundamental game development concepts, including player movement, combat, enemy interactions, dungeon exploration, and gameplay progression.
 
 **Planned Features**
+
 - Player movement and controls.
 - Dungeon exploration.
 - Enemy encounters.
@@ -180,6 +188,7 @@ An original horror game inspired by the Nuckelavee, a terrifying creature from O
 The game centers around exploration, atmospheric horror, and the discovery of documented reports and recordings connected to the island's mysterious events.
 
 **Planned Features**
+
 - Atmospheric island exploration.
 - Horror-focused environmental design.
 - Collectible reports and recordings.
