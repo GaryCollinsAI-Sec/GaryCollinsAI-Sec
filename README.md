@@ -158,24 +158,15 @@ My development toolkit includes programming languages, frameworks, and tools use
 
 My game development portfolio focuses on creating original interactive experiences and demonstrating practical gameplay programming.
 
-### 1. 2D Dungeon Game
+### 1. Space Invaders
 
-**2D Game Development | Gameplay Programming | Game Mechanics**
+**2D Game Development | Gameplay Programming | Godot**
 
-An independent game development project focused on creating a dungeon-based experience.
+An independent game development project focused on creating a classic space invaders.
 
-The project explores fundamental game development concepts, including player movement, combat, enemy interactions, dungeon exploration, and gameplay progression.
+The project explores fundamental game development concepts, including player movement, combat, enemy interactions, and gameplay.
 
-**Planned Features**
-
-- Player movement and controls.
-- Dungeon exploration.
-- Enemy encounters.
-- Combat mechanics.
-- Health and damage systems.
-- Interactive objects.
-- Level progression.
-- Gameplay balancing.
+[View GitHub Repository]()
 
 **Project Status:** In Development
 
