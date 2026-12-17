@@ -166,7 +166,7 @@ An independent game development project focused on creating a classic space inva
 
 The project explores fundamental game development concepts, including player movement, combat, enemy interactions, and gameplay.
 
-[View GitHub Repository]()
+[View GitHub Repository](https://github.com/GaryCollinsAI-Sec/Space-invaders-game)
 
 **Project Status:** In Development
 
