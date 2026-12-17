@@ -168,26 +168,10 @@ The project explores fundamental game development concepts, including player mov
 
 [View GitHub Repository](https://github.com/GaryCollinsAI-Sec/Space-invaders-game)
 
-**Project Status:** In Development
 
-### 2. Nuckelavee
 
-**3D Horror Game | Exploration | Environmental Storytelling**
+### 2. 2D platformer project - In development
 
-An original horror game inspired by the Nuckelavee, a terrifying creature from Orcadian folklore.
-
-The game centers around exploration, atmospheric horror, and the discovery of documented reports and recordings connected to the island's mysterious events.
-
-**Planned Features**
-
-- Atmospheric island exploration.
-- Horror-focused environmental design.
-- Collectible reports and recordings.
-- Twelve collectible evidence items.
-- Creature encounters.
-- Environmental storytelling.
-- Multiple endings.
-- A secret ending as the primary completion objective.
 
 **Project Status:** Concept and Development Planning
 
